@@ -33,5 +33,5 @@ A lightweight Windows desktop widget combining air raid monitoring and electrici
 ---
 
 <p align="center">
-  <sub>© DEV MIHEY · Independent Software Development · Made with 💛💙 in Ukraine</sub>
+  <sub>© DEV MIHEY · Independent Software Development · Made with ❤️ in Ukraine</sub>
 </p>
