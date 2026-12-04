@@ -2,7 +2,7 @@
 
 **Independent Software Architect** · C / Python / Android · Motion Designer
 
-> Built for myself first. Shared for free under the MIT License — from Ukraine 🇺🇦  
+> Built for myself first. Shared for free as Freeware (Closed Source) — from Ukraine 🇺🇦  
 > Focused on freeware desktop tools and lightweight utilities. Core technology and commercial work stay off-market.
 
 `THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.`
